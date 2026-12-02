@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="The ultimate 6 or 7 quiz. Choose your answer.">
+  <title>6 or 7? 🗣️</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game" id="game">
+
+    <div class="top-bar">
+      <div class="logo">6 OR 7<span>?</span></div>
+      <div class="progress-info">
+        <span id="question-count">1 / 20</span>
+        <span id="score">SCORE: 0</span>
+      </div>
+    </div>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progress"></div>
+    </div>
+
+    <section class="arena" id="arena">
+
+      <div class="side side-six" id="side-six">
+        <div class="side-number" id="number-six">6</div>
+        <div class="side-label">SIX</div>
+        <div class="side-hint">CLICK LEFT</div>
+      </div>
+
+      <div class="side side-seven" id="side-seven">
+        <div class="side-number" id="number-seven">7</div>
+        <div class="side-label">SEVEN</div>
+        <div class="side-hint">CLICK RIGHT</div>
+      </div>
+
+      <div class="center-content">
+        <div class="eyebrow" id="eyebrow">THE ULTIMATE TEST</div>
+
+        <h1 id="question">How many sides does a hexagon have?</h1>
+
+        <p class="instruction" id="instruction">
+          PICK YOUR ANSWER
+        </p>
+
+        <div class="answer-feedback" id="feedback" aria-live="polite"></div>
+      </div>
+
+      <button class="answer-button left-button"
+              id="left-button"
+              aria-label="Answer 6">
+        6
+      </button>
+
+      <button class="answer-button right-button"
+              id="right-button"
+              aria-label="Answer 7">
+        7
+      </button>
+
+    </section>
+
+    <section class="result-screen" id="result-screen" hidden>
+      <div class="result-emoji" id="result-emoji">🔥</div>
+      <p class="eyebrow">THE RESULTS ARE IN</p>
+      <h2 id="result-title">ABSOLUTE GENIUS</h2>
+      <div class="final-score" id="final-score">20 / 20</div>
+      <p id="result-message">You know ball.</p>
+      <button class="play-again" id="play-again">PLAY AGAIN ↻</button>
+    </section>
+
+    <footer>
+      <span>THE 6-7 CHALLENGE</span>
+      <span>CHOOSE WISELY 🗣️</span>
+    </footer>
+
+  </main>
+</body>
+</html>
